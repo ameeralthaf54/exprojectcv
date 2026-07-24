@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Create a perfect CV in minutes </title>
+
+
+<link rel="stylesheet" href="style.css">
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<h1>
+CV Maker
+</h1>
+
+
+
+<div class="main-box">
+
+
+
+<!-- FORM -->
+
+
+<div class="form-box">
+
+
+<h2>
+Personal Information
+</h2>
+
+
+<label>Photo</label>
+
+<input type="file" id="photo" accept="image/*">
+
+
+
+<label>Name</label>
+
+<input id="name" type="text">
+
+
+
+<label>Age</label>
+
+<input id="age" type="number">
+
+
+
+<label>Email</label>
+
+<input id="email" type="email">
+
+
+
+<label>Phone</label>
+
+<input id="phone" type="text">
+
+
+
+<label>Skills</label>
+
+<textarea id="skills"></textarea>
+
+
+
+<label>Experience</label>
+
+<textarea id="experience"></textarea>
+
+
+
+<label>About Me</label>
+
+<textarea id="about"></textarea>
+
+
+
+
+
+<button onclick="generateCV()">
+
+Submit CV Information
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- CV PREVIEW -->
+
+
+<div class="preview-box">
+
+
+<div id="cv">
+
+
+<div class="cv-header">
+
+
+<img id="previewPhoto"
+src="https://via.placeholder.com/150">
+
+
+<h2 id="pname">
+Name
+</h2>
+
+
+<p id="page">
+Age
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="cv-content">
+
+
+<h3>Email</h3>
+
+<p id="pemail"></p>
+
+
+
+<h3>Phone</h3>
+
+<p id="pphone"></p>
+
+
+
+<h3>Skills</h3>
+
+<p id="pskills"></p>
+
+
+
+<h3>Experience</h3>
+
+<p id="pexperience"></p>
+
+
+
+<h3>About</h3>
+
+<p id="pabout"></p>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<button id="downloadPoster">
+
+Download CV
+
+</button>
+
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- LOADING -->
+
+
+<div id="loading">
+
+
+<div class="loader"></div>
+
+
+<h2>
+Creating CV PDF
+</h2>
+
+
+<p>
+Please wait 30 seconds
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- DEATH POSTER -->
+
+
+<div id="poster">
+
+
+<div id="deathPoster"
+class="death-frame">
+
+
+
+<h1>
+In Loving Memory
+</h1>
+
+
+
+
+<img id="posterPhoto">
+
+
+
+
+
+<h2 id="posterName"></h2>
+
+
+
+<p id="posterAge"></p>
+
+
+
+<p id="posterDate"></p>
+
+
+
+<p id="posterTime"></p>
+
+
+
+
+
+<div id="memoryText">
+
+</div>
+
+
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
